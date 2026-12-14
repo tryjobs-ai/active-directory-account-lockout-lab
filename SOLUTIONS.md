@@ -1,4 +1,4 @@
-# Lab 38 solutions
+# Active Directory Account Lockout Lab Solutions
 
 **Spoilers.** Try each ticket first. The point is the investigation, not the answer.
 

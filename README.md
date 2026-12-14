@@ -1,4 +1,4 @@
-# Lab 38 — Troubleshoot account lockouts
+# Active Directory Account Lockout Lab
 
 A service account keeps locking out, and an account lockout policy doesn't do what the policy document says. Both are among the most common identity tickets, and both are solved with evidence, not guesses.
 
