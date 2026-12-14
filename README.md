@@ -4,6 +4,8 @@ A service account keeps locking out, and an account lockout policy doesn't do wh
 
 You deploy a small Active Directory environment in your own Azure subscription: a domain controller, **DC01**, and a member server, **APP01**. A script breaks something in one of 2 ways. Each break comes with a ticket. You investigate with the same tools admins use at work, fix the cause, and run a verifier that reports `PASS` or `FAIL`.
 
+Looking to move beyond help desk? Get early access to Jobs AI at [tryjobs.work](https://tryjobs.work).
+
 ## What you'll learn
 
 - **Tracing a lockout to its source.** When an account locks, the domain controller logs **event 4740** in its Security log. Its **Caller Computer Name** field names the computer the bad passwords came from. On that computer, find what still uses the old password: a scheduled task, a service, a mapped drive, or saved credentials.
